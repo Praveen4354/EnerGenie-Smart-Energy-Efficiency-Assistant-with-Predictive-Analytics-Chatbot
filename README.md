@@ -102,13 +102,4 @@ Models were serialized using `Pickle` and loaded in a `Streamlit` web app. Users
 This project is a research/academic prototype. Reuse is permitted with citation.
 
 ---
-## 📎 Reference
 
-See the full concept paper here: [`Energenie.pdf`](./Energenie.pdf)
-
-
-
-
-
-[ Dataset ] → [ Preprocessing ] → [ Model Training (LSTM, XGBoost, LGBM) ]
-→ [ Model Evaluation ] → [ Deployment via Streamlit UI + Chatbot ]
