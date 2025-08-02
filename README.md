@@ -102,6 +102,9 @@ Models were serialized using `Pickle` and loaded in a `Streamlit` web app. Users
 This project is a research/academic prototype. Reuse is permitted with citation.
 
 ---
+## 📎 Reference
+
+See the full concept paper here: [`Energenie.pdf`](./Energenie.pdf)
 
 
 
